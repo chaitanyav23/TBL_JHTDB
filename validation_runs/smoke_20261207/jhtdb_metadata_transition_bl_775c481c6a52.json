@@ -1,0 +1,213 @@
+{
+ "constants": {
+  "bytes_per_datapoint": 4,
+  "decimals": 7,
+  "max_cutout_size": 16.0,
+  "max_data_points": 2000000,
+  "max_local_cutout_size": 3072.0,
+  "max_num_chunks": 262144,
+  "maximum_processes": 128,
+  "missing_value_placeholder": -999.9,
+  "turbulence_email_address": "turbulence@lists.johnshopkins.edu"
+ },
+ "dataset": {
+  "code": "transition_bl",
+  "description": null,
+  "name": "Transitional Boundary Layer",
+  "physicalVariables": [
+   {
+    "code": "velocity",
+    "isPersistent": true,
+    "name": "Velocity",
+    "offsets": [
+     {
+      "code": "velocity",
+      "coordinate": [
+       30.2185,
+       0,
+       0
+      ]
+     }
+    ],
+    "spatialOperatorMethods": [
+     {
+      "methods": [
+       "none",
+       "lag4"
+      ],
+      "operator": "field"
+     },
+     {
+      "methods": [
+       "fd4noint",
+       "fd4lag4"
+      ],
+      "operator": "gradient"
+     },
+     {
+      "methods": [
+       "fd4noint",
+       "fd4lag4"
+      ],
+      "operator": "hessian"
+     },
+     {
+      "methods": [
+       "fd4noint",
+       "fd4lag4"
+      ],
+      "operator": "laplacian"
+     }
+    ],
+    "temporalMethods": [
+     "none",
+     "pchip"
+    ]
+   },
+   {
+    "code": "pressure",
+    "isPersistent": true,
+    "name": "Pressure",
+    "offsets": [
+     {
+      "code": "pressure",
+      "coordinate": [
+       30.2185,
+       0,
+       0
+      ]
+     }
+    ],
+    "spatialOperatorMethods": [
+     {
+      "methods": [
+       "none",
+       "lag4"
+      ],
+      "operator": "field"
+     },
+     {
+      "methods": [
+       "fd4noint",
+       "fd4lag4"
+      ],
+      "operator": "gradient"
+     },
+     {
+      "methods": [
+       "fd4noint",
+       "fd4lag4"
+      ],
+      "operator": "hessian"
+     }
+    ],
+    "temporalMethods": [
+     "none",
+     "pchip"
+    ]
+   },
+   {
+    "code": "position",
+    "isPersistent": false,
+    "name": "Position",
+    "offsets": [
+     {
+      "code": "position",
+      "coordinate": [
+       30.2185,
+       0,
+       0
+      ]
+     }
+    ],
+    "spatialOperatorMethods": [
+     {
+      "methods": [
+       "lag4"
+      ],
+      "operator": "field"
+     }
+    ],
+    "temporalMethods": [
+     "pchip"
+    ]
+   }
+  ],
+  "simulation": {
+   "tlims": {
+    "isDiscrete": false,
+    "isPeriodic": false,
+    "lower": "0",
+    "n": 4701,
+    "timeIndexShift": {
+     "getcutout": -1,
+     "getdata": 0
+    },
+    "upper": "1175.0"
+   },
+   "xlims": {
+    "isPeriodic": false,
+    "lower": "30.21850",
+    "n": 3320,
+    "spacing": 0.292210466,
+    "upper": "1000.065"
+   },
+   "ylims": {
+    "isPeriodic": false,
+    "lower": "0",
+    "n": 224,
+    "spacing": "irregular transition bl dy",
+    "upper": "26.48795"
+   },
+   "zlims": {
+    "isPeriodic": true,
+    "lower": "0",
+    "n": 2048,
+    "spacing": 0.117244748,
+    "upper": "240"
+   }
+  },
+  "storage": {
+   "chunks": [
+    64,
+    64,
+    64
+   ],
+   "filepath": "/home/idies/workspace/turbulence-ceph-staging/sciserver-turbulence/transition_bl/transition_bl.zarr"
+  }
+ },
+ "source": "https://raw.githubusercontent.com/sciserver/giverny/refs/heads/main/metadata/configs/jhtdb_config.json",
+ "variables": [
+  {
+   "cardinality": 1,
+   "code": "pressure",
+   "component_codes": [
+    "p"
+   ],
+   "description": null,
+   "name": "Pressure"
+  },
+  {
+   "cardinality": 3,
+   "code": "velocity",
+   "component_codes": [
+    "ux",
+    "uy",
+    "uz"
+   ],
+   "description": null,
+   "name": "Velocity"
+  },
+  {
+   "cardinality": 3,
+   "code": "position",
+   "component_codes": [
+    "x",
+    "y",
+    "z"
+   ],
+   "description": null,
+   "name": "Position"
+  }
+ ]
+}

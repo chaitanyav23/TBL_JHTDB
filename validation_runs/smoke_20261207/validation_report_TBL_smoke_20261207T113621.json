@@ -1,0 +1,946 @@
+[
+ {
+  "category": "Index bookkeeping",
+  "name": "x: dl contiguous (unwrapped)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: dl_native == dl_unwrapped mod n",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: no duplicated native nodes",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: dl_native within [0, n)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: out_local maps to out_native",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: stencils inside block",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: coords == native coords",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: segments consistent",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: segments cover block exactly once",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "x: sum(w1)=0, sum(w2)=0",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: dl contiguous (unwrapped)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: dl_native == dl_unwrapped mod n",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: no duplicated native nodes",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: dl_native within [0, n)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: out_local maps to out_native",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: stencils inside block",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: coords == native coords",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: segments consistent",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: segments cover block exactly once",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "y: sum(w1)=0, sum(w2)=0",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: dl contiguous (unwrapped)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: dl_native == dl_unwrapped mod n",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: no duplicated native nodes",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: dl_native within [0, n)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: out_local maps to out_native",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: stencils inside block",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: coords == native coords + whole periods",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: unwrapped spacing continuous",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: segments consistent",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: segments cover block exactly once",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Index bookkeeping",
+  "name": "z: sum(w1)=0, sum(w2)=0",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "API conventions",
+  "name": "returned coordinates",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "server (400.15695, 0.505992, 0.234490) vs grid (400.15695, 0.505992, 0.234489)"
+ },
+ {
+  "category": "API conventions",
+  "name": "time mapping t=(ts-1)*dt",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "getData(t=400.0) equals cutout ts=[1601]; expected [1601]"
+ },
+ {
+  "category": "API conventions",
+  "name": "periodic z behaviour",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "server ZERO-PADS z indices > nz (no periodic wrap) -> split requests are required (implemented)"
+ },
+ {
+  "category": "Raw data",
+  "name": "probe block passed validation (coords, names, no zero planes, finite)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "x centred w1 == [1,-8,0,8,-1]/(12dx)",
+  "status": "PASS",
+  "metric": 1.1102230246251565e-16,
+  "threshold": 1e-12,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "x centred w2 == [-1,16,-30,16,-1]/(12dx^2)",
+  "status": "PASS",
+  "metric": 5.921189464667501e-17,
+  "threshold": 1e-12,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "z centred w1 == [1,-8,0,8,-1]/(12dz)",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": 1e-12,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "y Fornberg == original Vandermonde (d=1)",
+  "status": "PASS",
+  "metric": 1.0673928927953437e-15,
+  "threshold": 1e-08,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "y moment conditions sum w (y-y0)^k = k! delta(k,1), k=0..4",
+  "status": "PASS",
+  "metric": 3.013472993442636e-16,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "y Fornberg == original Vandermonde (d=2)",
+  "status": "PASS",
+  "metric": 8.049957675475829e-16,
+  "threshold": 1e-08,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "y moment conditions sum w (y-y0)^k = k! delta(k,2), k=0..4",
+  "status": "PASS",
+  "metric": 8.881784197001252e-16,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Weights",
+  "name": "y stencil centred on output node (nodes j-2..j+2)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "nodes [41, 42, 43, 44, 45], y0=0.505992223329912"
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform centred: first-derivative order",
+  "status": "PASS",
+  "metric": 3.998861819812452,
+  "threshold": 3.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform centred: second-derivative order",
+  "status": "PASS",
+  "metric": 3.999047904663832,
+  "threshold": 3.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform one-sided (0..4): first-derivative order",
+  "status": "PASS",
+  "metric": 3.924960888427848,
+  "threshold": 3.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform one-sided (0..4): second-derivative order",
+  "status": "PASS",
+  "metric": 2.9289352319526003,
+  "threshold": 2.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform one-sided (-1..3): first-derivative order",
+  "status": "PASS",
+  "metric": 3.9649628965901638,
+  "threshold": 3.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "uniform one-sided (-1..3): second-derivative order",
+  "status": "PASS",
+  "metric": 2.9725851631032354,
+  "threshold": 2.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "smoothly stretched centred: first-derivative order",
+  "status": "PASS",
+  "metric": 3.9891150237678,
+  "threshold": 3.7,
+  "details": ""
+ },
+ {
+  "category": "Convergence",
+  "name": "smoothly stretched centred: second-derivative order",
+  "status": "PASS",
+  "metric": 4.006404120084641,
+  "threshold": 2.7,
+  "details": ""
+ },
+ {
+  "category": "Pipeline (polynomial)",
+  "name": "production geometry (unwrapped z halo coords): all 12 outputs exact for degree<=4 polynomials",
+  "status": "PASS",
+  "metric": 1.4915741366952005e-14,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Pipeline (polynomial)",
+  "name": "active plan (smoke): all 12 outputs exact for degree<=4 polynomials",
+  "status": "PASS",
+  "metric": 1.3966903170507717e-14,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Pipeline (polynomial)",
+  "name": "three non-contiguous y planes: all 12 outputs exact for degree<=4 polynomials",
+  "status": "PASS",
+  "metric": 2.2019354854645633e-13,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Analytic functions",
+  "name": "f = x^4 + z^4: df/dx exact up to float64 round-off",
+  "status": "PASS",
+  "metric": 4.169344902038574e-05,
+  "threshold": 0.00043607080894352153,
+  "details": "(absolute error vs. round-off bound)"
+ },
+ {
+  "category": "Analytic functions",
+  "name": "f = x^4 + z^4: df/dz exact up to float64 round-off",
+  "status": "PASS",
+  "metric": 5.799257041871897e-05,
+  "threshold": 0.0003526965084800948,
+  "details": "(absolute error vs. round-off bound)"
+ },
+ {
+  "category": "Analytic functions",
+  "name": "f = x^4 + z^4: d2f/dx2 + d2f/dz2 exact up to float64 round-off",
+  "status": "PASS",
+  "metric": 0.08606635499745607,
+  "threshold": 0.47749193876219254,
+  "details": "(absolute error vs. round-off bound)"
+ },
+ {
+  "category": "Analytic functions",
+  "name": "f = sin x + y^3 + cos z: equals predicted discrete derivatives",
+  "status": "PASS",
+  "metric": 1.632504568756868e-12,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Periodic z",
+  "name": "region at lower seam z=0 (production): output == discrete-derivative prediction, all requests inside [1, nz]",
+  "status": "PASS",
+  "metric": 6.213169885080626e-05,
+  "threshold": 0.0002,
+  "details": "segments [(2046, 2047, 0), (0, 66, 2)], 4 requests"
+ },
+ {
+  "category": "Periodic z",
+  "name": "region ending at upper seam (k = nz-1): output == discrete-derivative prediction, all requests inside [1, nz]",
+  "status": "PASS",
+  "metric": 6.213169888630464e-05,
+  "threshold": 0.0002,
+  "details": "segments [(1981, 2047, 0), (0, 1, 67)], 4 requests"
+ },
+ {
+  "category": "Periodic z",
+  "name": "mid-domain region (no wrap): output == discrete-derivative prediction, all requests inside [1, nz]",
+  "status": "PASS",
+  "metric": 6.150131959010843e-05,
+  "threshold": 0.0002,
+  "details": "segments [(998, 1066, 0)], 2 requests"
+ },
+ {
+  "category": "Periodic z",
+  "name": "single node at z=0: output == discrete-derivative prediction, all requests inside [1, nz]",
+  "status": "PASS",
+  "metric": 3.8193024410027695e-05,
+  "threshold": 0.0002,
+  "details": "segments [(2046, 2047, 0), (0, 2, 2)], 4 requests"
+ },
+ {
+  "category": "Periodic z",
+  "name": "original z-range [2047, 2115] (zero padded) is rejected",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "velocity: 67 all-zero z-plane(s) (first at local z index 2, time slot 0); this is server zero padding of an ou"
+ },
+ {
+  "category": "Pipeline (polynomial)",
+  "name": "one-sided: x start / wall-adjacent y: all 12 outputs exact for degree<=4 polynomials",
+  "status": "PASS",
+  "metric": 2.02322913732587e-14,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Pipeline (polynomial)",
+  "name": "one-sided: x end / top y: all 12 outputs exact for degree<=4 polynomials",
+  "status": "PASS",
+  "metric": 2.248810128852901e-12,
+  "threshold": 1e-09,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "S symmetric (exact)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "Omega antisymmetric (exact)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "S + Omega == A",
+  "status": "PASS",
+  "metric": 1.3327682296653944e-16,
+  "threshold": 1e-15,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "Omega_ij == -1/2 eps_ijk omega_k",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "||Omega||^2 == |omega|^2 / 2",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "Q == -1/2 A_ij A_ji",
+  "status": "PASS",
+  "metric": 2.3922900910994636e-16,
+  "threshold": 1e-13,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "divergence == trace(A)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "linear flow, solid-body rotation (Q = Omega0^2)",
+  "status": "PASS",
+  "metric": 6.250555628639631e-14,
+  "threshold": 1e-10,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "linear flow, planar pure strain (Q = -a^2)",
+  "status": "PASS",
+  "metric": 1.149080830487037e-14,
+  "threshold": 1e-10,
+  "details": ""
+ },
+ {
+  "category": "Tensor algebra",
+  "name": "linear flow, simple shear (Q = 0)",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": 1e-10,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "|div u| / ||grad u||_F from SERVER gradients (same nodes)",
+  "status": "INFO",
+  "metric": 0.027816112870146698,
+  "threshold": null,
+  "details": "median; local median 2.78e-02 -> the divergence level is a property of the stored data + 4th-order collocated differencing, not of this implementation"
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d(u,v,w)/dx vs server fd4noint",
+  "status": "PASS",
+  "metric": 5.582186957596429e-08,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d(u,v,w)/dy vs server fd4noint",
+  "status": "PASS",
+  "metric": 3.3827621562125247e-07,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d(u,v,w)/dz vs server fd4noint",
+  "status": "PASS",
+  "metric": 1.431589852851413e-07,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d2(u,v,w)/dx2 vs server fd4noint",
+  "status": "PASS",
+  "metric": 9.346210139328299e-08,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d2(u,v,w)/dy2 vs server fd4noint",
+  "status": "PASS",
+  "metric": 5.6485340964923795e-05,
+  "threshold": 0.001,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "d2(u,v,w)/dz2 vs server fd4noint",
+  "status": "PASS",
+  "metric": 6.443200176351383e-07,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "laplacian(u,v,w) vs server fd4noint",
+  "status": "PASS",
+  "metric": 2.5278855831172035e-05,
+  "threshold": 0.001,
+  "details": ""
+ },
+ {
+  "category": "JHTDB reference",
+  "name": "grad p vs server fd4noint",
+  "status": "PASS",
+  "metric": 5.01892509930845e-07,
+  "threshold": 1e-05,
+  "details": ""
+ },
+ {
+  "category": "Legacy equivalence",
+  "name": "velocity: new == original formulas on identical input",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": 1e-08,
+  "details": "(differences = original's hard-coded dx/dz digits and float rounding order)"
+ },
+ {
+  "category": "Legacy equivalence",
+  "name": "velocity_gradient: new == original formulas on identical input",
+  "status": "PASS",
+  "metric": 5.886004745733077e-10,
+  "threshold": 1e-08,
+  "details": "(differences = original's hard-coded dx/dz digits and float rounding order)"
+ },
+ {
+  "category": "Legacy equivalence",
+  "name": "pressure_gradient: new == original formulas on identical input",
+  "status": "PASS",
+  "metric": 4.863182205787372e-10,
+  "threshold": 1e-08,
+  "details": "(differences = original's hard-coded dx/dz digits and float rounding order)"
+ },
+ {
+  "category": "Legacy equivalence",
+  "name": "velocity_laplacian: new == original formulas on identical input",
+  "status": "PASS",
+  "metric": 1.584333885930474e-10,
+  "threshold": 1e-08,
+  "details": "(differences = original's hard-coded dx/dz digits and float rounding order)"
+ },
+ {
+  "category": "Reliability",
+  "name": "error classification (HTTP 429/5xx, timeouts, JSON retried; 4xx, limits, validation not)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Reliability",
+  "name": "transient errors retried with capped exponential backoff",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "sleeps [1.0, 2.0, 3.0]"
+ },
+ {
+  "category": "Reliability",
+  "name": "permanent error not retried",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "1 attempt(s)"
+ },
+ {
+  "category": "Reliability",
+  "name": "persistent transient error gives up after max_retries+1 attempts",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "5 attempts"
+ },
+ {
+  "category": "Security",
+  "name": "token redacted from error messages",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Security",
+  "name": "generic token= URL parameter redacted",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Checkpointing",
+  "name": "crash: products marked only for the fully written batch, raw for both",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Checkpointing",
+  "name": "resume re-downloads only incomplete raw snapshots",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "new requests for ts [1607]; batch sources ['raw', 'download']"
+ },
+ {
+  "category": "Checkpointing",
+  "name": "resumed products bit-identical to uninterrupted run (partial garbage overwritten)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Checkpointing",
+  "name": "completed run: re-running does nothing",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Checkpointing",
+  "name": "incompatible configuration refused, file unchanged",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "test_raw.h5 was created with a different configuration (signature 146d48c1ee64 vs current 2a5bb3cf591f). Differences: ['download_native.z: f"
+ },
+ {
+  "category": "Checkpointing",
+  "name": "foreign/unsigned file refused",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Reliability",
+  "name": "permanent HTTP 400 aborts without retry",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "1 request(s)"
+ },
+ {
+  "category": "Reliability",
+  "name": "persistent HTTP 503 aborts after retries",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "4 request(s)"
+ },
+ {
+  "category": "Checkpointing",
+  "name": "keep_raw=False gives identical products",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Checkpointing",
+  "name": "live store: re-running a complete extraction makes no requests",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "all snapshots complete",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "4/4"
+ },
+ {
+  "category": "Integrity",
+  "name": "coordinates and time axis match the configuration",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "no NaN/Inf in completed snapshots",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "no all-zero planes in stored velocity (original-notebook failure mode)",
+  "status": "PASS",
+  "metric": null,
+  "threshold": null,
+  "details": "0 zero planes"
+ },
+ {
+  "category": "Integrity",
+  "name": "strain tensor exactly symmetric",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": 0.0,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "rotation tensor exactly antisymmetric",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": 0.0,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "S + Omega == A (float32 rounding)",
+  "status": "PASS",
+  "metric": 3.889904197105491e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "vorticity consistent with A",
+  "status": "PASS",
+  "metric": 6.807332344934609e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "divergence == trace(A)",
+  "status": "PASS",
+  "metric": 1.4587140739145592e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "Q consistent with stored S, Omega",
+  "status": "PASS",
+  "metric": 1.993834611158711e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "|u| consistent with u",
+  "status": "PASS",
+  "metric": 4.7410365215194616e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "|omega| consistent with omega",
+  "status": "PASS",
+  "metric": 6.438026644584234e-08,
+  "threshold": 4.76837158203125e-07,
+  "details": ""
+ },
+ {
+  "category": "Integrity",
+  "name": "stored velocity == raw store values at output nodes (exact)",
+  "status": "PASS",
+  "metric": 0.0,
+  "threshold": null,
+  "details": ""
+ },
+ {
+  "category": "Physical consistency",
+  "name": "|div u| / ||grad u||_F",
+  "status": "INFO",
+  "metric": 0.022836519292649113,
+  "threshold": null,
+  "details": "median; mean 2.66e-02, 95th pct 6.37e-02, 99th pct 7.86e-02, max 8.08e-02"
+ }
+]
